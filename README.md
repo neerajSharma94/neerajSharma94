@@ -23,6 +23,13 @@
 - 📊 **Data catalogue portal**: one place to register apps and embed Power BI dashboards in resizable tiles
 - 🔎 **Smart search** with Elasticsearch across several products
 
+### 🌟 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🏥 [**Hospital Management System**](https://github.com/neerajSharma94/hospital-management-system) | Full-stack app with role-based access, patient registry, vitals tracking with trend charts and status alerts, staff management, OpenAPI docs | React 19 · TypeScript · MUI · Node.js · Express 5 · MongoDB · Playwright · Docker |
+| 🏨 [**Coralwood Hotel**](https://github.com/neerajSharma94/coralwood-hotel) · [live demo](https://neerajsharma94.github.io/coralwood-hotel/) | Hotel website with URL-synced room filters, booking form with live price estimate, saved-room comparison and dark mode | React 19 · TypeScript · Vite · Vitest · GitHub Actions |
+
 ### 🧰 Tech stack
 
 **Languages**
